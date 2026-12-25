@@ -1,23 +1,50 @@
-## Hi there 👋
+# Mike Gorodetskyy - Indi Vision
 
-# Welcome to My GitHub Profile!
+Enterprise ERP Modernization, Microsoft Cloud & AI Engineering across Europe, including Ukraine.
 
-## About Me
-I am a specialist in market development, now working with martech and data research. As part of developing these skills, I am learning how to use data science tools to conduct marketing and user research. Data science and AI allow you to significantly increase the speed of solving tasks, increase conversion rates, and get better customer acquisition costs.
+**Website:** [indi.vision](https://indi.vision) | **Contact:** [sales@indi.vision](mailto:sales@indi.vision) | **Offices:** Kyiv (Ukraine) | Cambridge (UK) | Plovdiv (Bulgaria)
 
-!Cat Picture
+---
 
-## Skills
-- **Languages**: Python, Microsoft Cloud: Power Automate, Power BI
-- **Frameworks**: Microsoft 365 Maturity Model – Governance, Risk, and Compliance
-- **Tools**: Git, VS Code, Docker
+## Verified Credentials & Track Record
 
-## Projects
-- **Project 1**: Collecting and analyzing data for a paraclinical study
-- **Project 2**: Building an analytical system in the field of AML/KYC/KYB using analysis tools with Python and Pandas
+- **Partner Status:** Microsoft Partner | Google Partner | EBRD Authorized
+- **Team Expertise:** 29 verified credentials (5 Flagship + 24 Practice, including Google Gemini 2026-2029 and UK Data Science)
+- **Delivery Proof:** 34 verified enterprise deployments across manufacturing, distribution, finance, healthcare, and professional services
+- **Engineering Principles:** 100% client IP ownership, predictable total cost of ownership, zero vendor lock-in, and deterministic audit verification
 
-## Contact
-- LinkedIn
-- 3291019@gmail.com
-## Note for the Instructor
-In this piece, I didn't include the names of the clients and the content of the work because that is under NDA. If necessary, I can ask for permission from the clients or provide a letter of recommendation.
+---
+
+## Flagship Achievements & Engineering Platforms
+
+### 1. Microsoft Dynamics 365 Business Central Localization & MigrationFactory
+- Built a modular **7-app Business Central localization suite** designed for AppSource readiness, combining IFRS and local statutory accounting, tax compliance, SAF-T / e-invoicing readiness, and dual-book fixed assets.
+- Engineered **MigrationFactory** with automated ERP cutover pipelines, deterministic opening-balance reconciliation (`Account 00 = 0.00` verification), and multi-country European expansion architecture.
+
+### 2. AI Cloud 365 & Enterprise AI Delivery
+- Designed and shipped production AI workflows, executive analytics, and custom B2B platforms on Microsoft 365, Dynamics 365, Azure, and Google Cloud.
+- Focused on measurable board-level outcomes: financial transparency, audit readiness, operational speed, and full client ownership of code and data.
+
+### 3. Indi Talos - Autonomous AI Governance & Security
+- Built **Indi Talos**, an autonomous AI review and release-governance layer that enforces multi-contour access isolation, OWASP security hardening, automated regression testing, and deterministic pre-release verification gates.
+
+### 4. Compliance, KYB & Automated Due Diligence
+- Developed offline statutory identifier validation, corporate screening workflows, and structured due-diligence automation for regulated European and UK B2B operations.
+
+---
+
+## Core Focus Areas
+
+| Domain | Focus |
+|---|---|
+| **Enterprise ERP & Finance** | Microsoft Dynamics 365 Business Central, AL extensions, IFRS & statutory compliance, automated ERP migration & reconciliation |
+| **Cloud & AI Engineering** | Microsoft 365, Azure, Google Cloud, multi-agent AI orchestration, data pipelines, custom B2B portals & digital platforms |
+| **Security & Governance** | Zero-trust RBAC, multi-contour isolation, automated QA/verification gates, GDPR-aligned architecture |
+
+---
+
+## Connect
+
+- **Web:** [https://indi.vision](https://indi.vision)
+- **Inquiries:** [sales@indi.vision](mailto:sales@indi.vision) | [info@indi.vision](mailto:info@indi.vision)
+- **Locations:** Kyiv (Ukraine) | Cambridge (UK) | Plovdiv (Bulgaria)
